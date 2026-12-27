@@ -1,0 +1,137 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Amr Ibrahim Siyam - Data Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="50%" stop-color="#0D1932" />
+      <stop offset="100%" stop-color="#091326" />
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(940 130) rotate(90) scale(190 290)">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 40) rotate(90) scale(150 240)">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="1" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.9" />
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="60" y1="90" x2="560" y2="155" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="70%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#93C5FD" />
+    </linearGradient>
+    <linearGradient id="pipeGrad" x1="740" y1="60" x2="1130" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+    <clipPath id="clip">
+      <rect width="1200" height="280" rx="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="280" fill="url(#bg)" />
+    <rect width="1200" height="280" fill="url(#grid)" />
+    <rect width="1200" height="280" fill="url(#glowBlue)" />
+    <rect width="1200" height="280" fill="url(#glowCyan)" />
+
+    <!-- Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="17.25" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5" />
+
+    <!-- Status Pill -->
+    <rect x="64" y="54" width="212" height="28" rx="14" fill="#172554" fill-opacity="0.85" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1" />
+    <circle cx="82" cy="68" r="4" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="95" y="72.5" fill="#BFDBFE" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2">DATA ENGINEER • EGYPT</text>
+
+    <!-- Main Name -->
+    <text x="64" y="138" fill="url(#nameGrad)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8">Amr Ibrahim Siyam</text>
+
+    <!-- Subtitle -->
+    <text x="64" y="176" fill="#CBD5E1" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="500">Building real-time &amp; batch data pipelines, lakehouse systems &amp; AI-ready APIs</text>
+
+    <!-- Tech Pill Strip -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#93C5FD">
+      <rect x="64" y="204" width="82" height="26" rx="7" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <text x="105" y="221" text-anchor="middle">Python</text>
+
+      <rect x="156" y="204" width="58" height="26" rx="7" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <text x="185" y="221" text-anchor="middle">SQL</text>
+
+      <rect x="224" y="204" width="76" height="26" rx="7" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <text x="262" y="221" text-anchor="middle">Spark</text>
+
+      <rect x="310" y="204" width="76" height="26" rx="7" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <text x="348" y="221" text-anchor="middle">Kafka</text>
+
+      <rect x="396" y="204" width="108" height="26" rx="7" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <text x="450" y="221" text-anchor="middle">Databricks</text>
+
+      <rect x="514" y="204" width="84" height="26" rx="7" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <text x="556" y="221" text-anchor="middle">Airflow</text>
+
+      <rect x="608" y="204" width="56" height="26" rx="7" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <text x="636" y="221" text-anchor="middle">dbt</text>
+    </g>
+
+    <!-- Right-side Animated Data Pipeline Visual -->
+    <g>
+      <!-- Connector Paths -->
+      <path d="M 790 88 C 845 88, 845 140, 898 140" stroke="url(#pipeGrad)" stroke-opacity="0.45" stroke-width="2" fill="none" />
+      <path d="M 790 192 C 845 192, 845 140, 898 140" stroke="url(#pipeGrad)" stroke-opacity="0.45" stroke-width="2" fill="none" />
+      <path d="M 962 140 L 1044 88" stroke="url(#pipeGrad)" stroke-opacity="0.45" stroke-width="2" fill="none" />
+      <path d="M 962 140 L 1044 192" stroke="url(#pipeGrad)" stroke-opacity="0.45" stroke-width="2" fill="none" />
+
+      <!-- Animated Flow Dashes -->
+      <path d="M 790 88 C 845 88, 845 140, 898 140" stroke="#38BDF8" stroke-width="2" stroke-dasharray="6 14" fill="none">
+        <animate attributeName="stroke-dashoffset" values="20;0" dur="1.8s" repeatCount="indefinite" />
+      </path>
+      <path d="M 790 192 C 845 192, 845 140, 898 140" stroke="#38BDF8" stroke-width="2" stroke-dasharray="6 14" fill="none">
+        <animate attributeName="stroke-dashoffset" values="20;0" dur="1.8s" repeatCount="indefinite" />
+      </path>
+      <path d="M 962 140 L 1044 88" stroke="#A78BFA" stroke-width="2" stroke-dasharray="6 14" fill="none">
+        <animate attributeName="stroke-dashoffset" values="20;0" dur="1.6s" repeatCount="indefinite" />
+      </path>
+      <path d="M 962 140 L 1044 192" stroke="#34D399" stroke-width="2" stroke-dasharray="6 14" fill="none">
+        <animate attributeName="stroke-dashoffset" values="20;0" dur="1.6s" repeatCount="indefinite" />
+      </path>
+
+      <!-- Source Node 1: Stream -->
+      <rect x="720" y="64" width="84" height="48" rx="12" fill="#0F172A" fill-opacity="0.92" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.3" />
+      <text x="762" y="85" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="10" font-weight="700">STREAM</text>
+      <text x="762" y="101" text-anchor="middle" fill="#E2E8F0" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600">Kafka</text>
+
+      <!-- Source Node 2: Batch -->
+      <rect x="720" y="168" width="84" height="48" rx="12" fill="#0F172A" fill-opacity="0.92" stroke="#60A5FA" stroke-opacity="0.6" stroke-width="1.3" />
+      <text x="762" y="189" text-anchor="middle" fill="#60A5FA" font-family="ui-monospace, monospace" font-size="10" font-weight="700">BATCH</text>
+      <text x="762" y="205" text-anchor="middle" fill="#E2E8F0" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600">Airflow</text>
+
+      <!-- Center Node: Lakehouse -->
+      <rect x="886" y="106" width="98" height="68" rx="14" fill="#172554" fill-opacity="0.92" stroke="#60A5FA" stroke-opacity="0.85" stroke-width="1.6" />
+      <text x="935" y="131" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="10" font-weight="700">TRANSFORM</text>
+      <text x="935" y="149" text-anchor="middle" fill="#FFFFFF" font-family="ui-sans-serif, sans-serif" font-size="12.5" font-weight="700">Spark + dbt</text>
+      <text x="935" y="164" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">Delta • SQL</text>
+
+      <!-- Output Node 1: Analytics -->
+      <rect x="1038" y="64" width="98" height="48" rx="12" fill="#0F172A" fill-opacity="0.92" stroke="#A78BFA" stroke-opacity="0.65" stroke-width="1.3" />
+      <text x="1087" y="85" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="10" font-weight="700">SERVE</text>
+      <text x="1087" y="101" text-anchor="middle" fill="#E2E8F0" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600">BI &amp; ML</text>
+
+      <!-- Output Node 2: APIs -->
+      <rect x="1038" y="168" width="98" height="48" rx="12" fill="#0F172A" fill-opacity="0.92" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.3" />
+      <text x="1087" y="189" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="10" font-weight="700">PRODUCT</text>
+      <text x="1087" y="205" text-anchor="middle" fill="#E2E8F0" font-family="ui-sans-serif, sans-serif" font-size="11" font-weight="600">APIs &amp; SaaS</text>
+    </g>
+
+    <!-- Bottom Accent Bar -->
+    <rect x="0" y="275" width="1200" height="5" fill="url(#accentLine)" />
+  </g>
+</svg>
